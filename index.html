@@ -46,17 +46,17 @@ section+section{border-top:1px solid var(--line);margin-top:3.5rem;padding-top:2
 <li>Data berada di penyimpanan pribadi aplikasi di HP Anda, yang dalam keadaan normal tidak bisa dibuka aplikasi lain. Monthly tidak menambahkan enkripsi sendiri pada catatan ini.</li>
 <li>Monthly tidak meminta izin internet.</li>
 <li>Backup otomatis Android untuk Monthly dimatikan.</li>
-<li>Jika Anda memakai kunci aplikasi, PIN dan kode pemulihan disimpan dalam bentuk hash, bukan angka aslinya. Sidik jari diproses oleh Android dan tidak pernah diterima Monthly.</li>
+<li>Jika Anda memakai kunci aplikasi, PIN dan kode pemulihan disimpan dalam bentuk hash, bukan angka aslinya. Data sidik jari atau wajah diproses oleh Android dan tidak pernah diterima Monthly.</li>
 </ul>
 
 <h2>3. Kamera dan foto struk</h2>
-<p>Kamera dan foto yang Anda pilih hanya dipakai saat Anda memindai struk. Tulisan pada struk dibaca di HP Anda. Salinan foto untuk pemindaian dihapus setelah selesai atau dibatalkan. Foto asli di galeri Anda tidak dihapus.</p>
+<p>Kamera dan foto yang Anda pilih hanya dipakai saat Anda memindai struk. Tulisan pada struk dibaca di HP Anda. Salinan foto untuk pemindaian dihapus setelah selesai atau dibatalkan. Jika aplikasi ditutup paksa di tengah pemindaian, salinan itu dapat tertinggal di cache aplikasi sampai pemindaian berikutnya. Foto asli di galeri Anda tidak dihapus.</p>
 
 <h2>4. Google ML Kit</h2>
 <p>Untuk membaca struk, Monthly memakai Google ML Kit. Menurut Google, komponen ini dapat mengumpulkan data teknis untuk diagnostik dan statistik pemakaian, seperti model HP, versi Android, versi aplikasi, pengenal per pemasangan, kinerja, dan kode error. Monthly sendiri tidak memiliki izin internet, tetapi layanan Google di HP Anda mungkin mengirim data teknis tersebut ke Google. Razen Labs tidak menerimanya. Lihat <a href="https://developers.google.com/ml-kit/android-data-disclosure">penjelasan data ML Kit</a> dan <a href="https://policies.google.com/privacy">Kebijakan Privasi Google</a>.</p>
 
 <h2>5. File yang Anda simpan atau bagikan</h2>
-<p>Anda dapat membuat file cadangan (JSON), CSV, dan PDF. File ini tidak dienkripsi dan berisi catatan keuangan Anda. File hanya disimpan atau dikirim ke tempat yang Anda pilih. Setelah itu, keamanannya bergantung pada tempat atau aplikasi tersebut. Salinan sementara file yang dibagikan dapat tersimpan di cache aplikasi.</p>
+<p>Anda dapat membuat file cadangan (JSON), CSV, dan PDF. File ini tidak dienkripsi dan berisi catatan keuangan Anda. File hanya disimpan atau dikirim ke tempat yang Anda pilih. Setelah itu, keamanannya bergantung pada tempat atau aplikasi tersebut. Salinan sementara file yang Anda bagikan atau pilih untuk dipulihkan dapat tersimpan di cache aplikasi.</p>
 <p>Sebelum memulihkan cadangan, Monthly menyimpan satu salinan data terakhir di penyimpanan pribadi aplikasi supaya pemulihan bisa dibatalkan.</p>
 
 <h2>6. Widget dan notifikasi</h2>
@@ -66,7 +66,7 @@ section+section{border-top:1px solid var(--line);margin-top:3.5rem;padding-top:2
 <ul>
 <li><strong>Kamera:</strong> memindai struk</li>
 <li><strong>Notifikasi dan getar:</strong> pengingat</li>
-<li><strong>Biometrik:</strong> membuka kunci dengan sidik jari</li>
+<li><strong>Biometrik:</strong> membuka kunci dengan sidik jari, atau wajah jika didukung HP</li>
 <li><strong>Berjalan setelah HP menyala:</strong> memasang kembali jadwal pengingat</li>
 </ul>
 <p>Izin kamera dan notifikasi boleh ditolak. Pencatatan manual tetap bisa dipakai. Beberapa izin teknis lain berasal dari komponen Android yang dipakai aplikasi.</p>
@@ -75,7 +75,7 @@ section+section{border-top:1px solid var(--line);margin-top:3.5rem;padding-top:2
 <p>Razen Labs tidak membagikan catatan Anda kepada siapa pun, karena tidak menerimanya. Data teknis ML Kit dijelaskan di bagian 4.</p>
 
 <h2>9. Lama penyimpanan dan penghapusan</h2>
-<p>Data tersimpan di HP sampai Anda menghapusnya. Anda dapat menghapus catatan di dalam aplikasi, menghapus data Monthly lewat pengaturan Android, atau menghapus aplikasinya. Data yang sudah dihapus tidak dapat kami pulihkan. File cadangan, CSV, atau PDF yang Anda simpan di luar aplikasi harus Anda hapus sendiri.</p>
+<p>Data tersimpan di HP sampai Anda menghapusnya. Anda dapat menghapus catatan di dalam aplikasi, menghapus data Monthly lewat pengaturan Android, atau menghapus aplikasinya. Catatan yang dihapus mungkin masih ada di salinan sebelum pemulihan (bagian 5) sampai salinan itu tergantikan atau semua data aplikasi dihapus. Data yang sudah dihapus tidak dapat kami pulihkan. File cadangan, CSV, atau PDF yang Anda simpan di luar aplikasi harus Anda hapus sendiri.</p>
 
 <h2>10. Anak-anak</h2>
 <p>Monthly tidak ditujukan untuk anak di bawah 13 tahun.</p>
@@ -109,17 +109,17 @@ section+section{border-top:1px solid var(--line);margin-top:3.5rem;padding-top:2
 <li>Data is kept in the app's private storage on your phone, which other apps normally cannot open. Monthly does not add its own encryption to these records.</li>
 <li>Monthly does not request internet permission.</li>
 <li>Android automatic backup is turned off for Monthly.</li>
-<li>If you use the app lock, your PIN and recovery code are stored as hashes, not in their original form. Fingerprints are processed by Android and are never received by Monthly.</li>
+<li>If you use the app lock, your PIN and recovery code are stored as hashes, not in their original form. Fingerprint or face data is processed by Android and is never received by Monthly.</li>
 </ul>
 
 <h2>3. Camera and receipt photos</h2>
-<p>The camera and the photos you choose are used only when you scan a receipt. Receipt text is read on your phone. The copy of the photo used for scanning is deleted when you finish or cancel. Original photos in your gallery are not deleted.</p>
+<p>The camera and the photos you choose are used only when you scan a receipt. Receipt text is read on your phone. The copy of the photo used for scanning is deleted when you finish or cancel. If the app is force-closed during a scan, that copy may remain in the app's cache until the next scan. Original photos in your gallery are not deleted.</p>
 
 <h2>4. Google ML Kit</h2>
 <p>Monthly uses Google ML Kit to read receipts. According to Google, this component may collect technical data for diagnostics and usage analytics, such as phone model, Android version, app version, per-installation identifiers, performance and error codes. Monthly itself has no internet permission, but Google services on your phone may send this technical data to Google. Razen Labs does not receive it. See the <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosure</a> and <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
 
 <h2>5. Files you save or share</h2>
-<p>You can create backup (JSON), CSV and PDF files. These files are not encrypted and contain your financial records. They are saved or sent only where you choose. After that, their security depends on that location or app. A temporary copy of a shared file may remain in the app's cache.</p>
+<p>You can create backup (JSON), CSV and PDF files. These files are not encrypted and contain your financial records. They are saved or sent only where you choose. After that, their security depends on that location or app. A temporary copy of a file you share or choose to restore may remain in the app's cache.</p>
 <p>Before restoring a backup, Monthly keeps one copy of your latest data in the app's private storage so the restore can be undone.</p>
 
 <h2>6. Widgets and notifications</h2>
@@ -129,7 +129,7 @@ section+section{border-top:1px solid var(--line);margin-top:3.5rem;padding-top:2
 <ul>
 <li><strong>Camera:</strong> scanning receipts</li>
 <li><strong>Notifications and vibration:</strong> reminders</li>
-<li><strong>Biometrics:</strong> unlocking with a fingerprint</li>
+<li><strong>Biometrics:</strong> unlocking with a fingerprint, or face if your phone supports it</li>
 <li><strong>Run after startup:</strong> restoring reminder schedules</li>
 </ul>
 <p>You may deny camera and notification permissions. Manual entry still works. Some other technical permissions come from Android components used by the app.</p>
@@ -138,7 +138,7 @@ section+section{border-top:1px solid var(--line);margin-top:3.5rem;padding-top:2
 <p>Razen Labs does not share your records with anyone, because it does not receive them. ML Kit technical data is described in section 4.</p>
 
 <h2>9. Retention and deletion</h2>
-<p>Data stays on your phone until you delete it. You can delete records in the app, clear Monthly's data in Android settings, or uninstall the app. We cannot recover deleted data. Backup, CSV or PDF files saved outside the app must be deleted by you.</p>
+<p>Data stays on your phone until you delete it. You can delete records in the app, clear Monthly's data in Android settings, or uninstall the app. Deleted records may remain in the pre-restore copy (section 5) until that copy is replaced or all app data is deleted. We cannot recover deleted data. Backup, CSV or PDF files saved outside the app must be deleted by you.</p>
 
 <h2>10. Children</h2>
 <p>Monthly is not directed at children under 13.</p>
